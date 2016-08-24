@@ -1,0 +1,1 @@
+这个demo，旨在创作基于scrollView的滚动错位效果。
